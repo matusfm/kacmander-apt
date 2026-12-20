@@ -2,16 +2,16 @@ Origin: kacmander
 Label: kacmander
 Suite: stable
 Codename: stable
-Date: Sun, 20 Dec 2026 13:26:17 UTC
+Date: Sun, 20 Dec 2026 14:39:25 UTC
 Architectures: amd64
 Components: main
 Description: kacmander apt repository (fork of GNU Midnight Commander)
 MD5Sum:
- 2b31a8471c4e8227d8183832cac9dfd7      914 main/binary-amd64/Packages
- 30f3b00b0e0306afbbe5009fa24b485e      591 main/binary-amd64/Packages.gz
+ ae70dc43d72f9b498abd719404bd33f0      914 main/binary-amd64/Packages
+ d62829d2aae64511acc5a88c9bcef92d      592 main/binary-amd64/Packages.gz
 SHA1:
- b01cb4aaaaaa36549c398c680bf87a6a9f24c3ff      914 main/binary-amd64/Packages
- b7c9d937435a7aa1eb1947fa028f73ad13b690e2      591 main/binary-amd64/Packages.gz
+ 4f6bf4ba1d7410056d04de6fcdc3dd3f282ff437      914 main/binary-amd64/Packages
+ 68d8aec788c1cc3d67a6bb6d65314e76a39bc2cd      592 main/binary-amd64/Packages.gz
 SHA256:
- fc4782170af2f3d1909ffab9519074a300dee2e4008f25a065c8ca9b21d958fd      914 main/binary-amd64/Packages
- c62f101b139c6c763c1074070d26c6e869c6ce607a3550d1032630a1f3d43bc3      591 main/binary-amd64/Packages.gz
+ b644854ea0eac932dcfe21d2032f04ecb79b40f6ace6f8bc0ffdd17b28ff4436      914 main/binary-amd64/Packages
+ fb5a2bef152a62a661aa7c96d925e2c32e9ecaec1d60fd9c9449bc27b04843fb      592 main/binary-amd64/Packages.gz
