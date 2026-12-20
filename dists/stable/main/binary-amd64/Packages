@@ -1,0 +1,20 @@
+Package: kacmander
+Version: 4.8.33-1
+Architecture: amd64
+Maintainer: Matus Kacmar <matus@kacmar.online>
+Installed-Size: 2997
+Depends: libc6 (>= 2.38), libglib2.0-0t64 (>= 2.78.0), libgpm2 (>= 1.20.7), libncursesw6 (>= 6.1), libssh2-1t64 (>= 1.2.8), libtinfo6 (>= 6), perl:any
+Section: utils
+Priority: optional
+Homepage: https://github.com/matusfm/kacmander
+Description: text-mode dual-panel file manager (fork of Midnight Commander)
+ kacmander is a fork of GNU Midnight Commander with its own name and colour
+ skin. It keeps the classic two-panel interface known from Norton Commander
+ and Volkov Commander, with an internal editor, viewer, and VFS for archives,
+ FTP and SFTP.
+Filename: pool/main/k/kacmander/kacmander_4.8.33-1_amd64.deb
+Size: 726144
+MD5sum: 1e54d88225dd036a2110dfef49848fbe
+SHA1: 513edcc4fc95a2aa28e391b394424efabb9419f8
+SHA256: 61a61551a22f06dbb4c70c41fb44493d1693e117303647dd2e15f6c2870b834f
+
