@@ -1,8 +1,8 @@
 Package: kacmander
-Version: 4.8.33-2
+Version: 4.8.33-3
 Architecture: amd64
 Maintainer: Matus Kacmar <matus@kacmar.online>
-Installed-Size: 2997
+Installed-Size: 2998
 Depends: libc6 (>= 2.38), libglib2.0-0t64 (>= 2.78.0), libgpm2 (>= 1.20.7), libncursesw6 (>= 6.1), libssh2-1t64 (>= 1.2.8), libtinfo6 (>= 6), perl:any
 Section: utils
 Priority: optional
@@ -12,9 +12,9 @@ Description: text-mode dual-panel file manager (fork of Midnight Commander)
  skin. It keeps the classic two-panel interface known from Norton Commander
  and Volkov Commander, with an internal editor, viewer, and VFS for archives,
  FTP and SFTP.
-Filename: pool/main/k/kacmander/kacmander_4.8.33-2_amd64.deb
-Size: 726432
-MD5sum: 786b0f9f9a7f057ae8b69a3561817bce
-SHA1: a7766f472418949fc49e93e2928c425952d3f934
-SHA256: 0f165b7fe82b03b6ec1925fb45e706e87d11e38bd350c33f15f4b98676f4956e
+Filename: pool/main/k/kacmander/kacmander_4.8.33-3_amd64.deb
+Size: 726564
+MD5sum: 7be5f4947fcaf497e3361113a1f8393e
+SHA1: 0a03c55b2150d02eb02cc1f7f4c88c98fa1ceddf
+SHA256: 8b3e556d8dc18739df1c84e2bae72b567b2101a4debeb0c303a8af3915423e78
 
